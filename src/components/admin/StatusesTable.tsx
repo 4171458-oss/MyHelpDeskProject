@@ -1,0 +1,1 @@
+// StatusesTable (/statuses)
